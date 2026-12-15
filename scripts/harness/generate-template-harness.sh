@@ -113,7 +113,7 @@ cat > "${REPO_ROOT}/.github/workflows/validate-pr-body.yml" <<'EOF'
 name: Validate pull request body
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
 
 permissions:
